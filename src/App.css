@@ -1,0 +1,49 @@
+/* CSS-переменные (лучше вынести в index.css :root) */
+:root {
+  --danger: #ef4444;
+  --danger-soft: #fee2e2;
+  --accent: #3b82f6;
+  --accent-soft: #dbeafe;
+  --border: #d1d5db;
+  --text-muted: #6b7280;
+}
+
+/* Валидация формы */
+.todo-form-wrapper { margin-bottom: 1rem; }
+.todo-form-row { display: flex; gap: 10px; }
+.todo-input {
+  flex: 1; padding: 12px; border: 2px solid var(--border); border-radius: 8px; font-size: 1rem; outline: none; transition: border-color 0.2s;
+}
+.todo-input:focus { border-color: var(--accent); }
+.todo-input.is-invalid { border-color: var(--danger); background: var(--danger-soft); }
+
+.todo-form-meta {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; min-height: 22px; margin-top: 6px; font-size: 0.82rem;
+}
+.form-error { margin: 0; color: var(--danger); font-weight: 500; }
+.char-counter { color: var(--text-muted); }
+.char-counter.is-near { color: #b45309; font-weight: 600; }
+.char-counter.is-over { color: var(--danger); font-weight: 600; }
+
+/* Поиск */
+.todo-search { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.todo-search-field { position: relative; display: flex; flex: 1; align-items: center; }
+.todo-search-input {
+  width: 100%; padding: 10px 78px 10px 12px; border: 2px solid var(--border); border-radius: 8px; font-size: 0.95rem; outline: none;
+}
+.todo-search-input:focus { border-color: var(--accent); }
+.search-status { position: absolute; right: 12px; font-size: 0.8rem; font-weight: 600; color: var(--accent); }
+.btn-clear-search { padding: 10px 16px; background: #f3f4f6; border: none; border-radius: 8px; cursor: pointer; font-size: 0.9rem; }
+
+/* Ошибки и пустые состояния */
+.error-state { color: var(--danger); }
+.search-counter { font-weight: 500; color: var(--text-muted); }
+
+/* Подсветка поиска (Доп. задание) */
+.search-highlight { background-color: var(--accent-soft); color: #1e3a8a; padding: 0 2px; border-radius: 3px; }
+
+/* Ошибка редактирования */
+.todo-edit-wrapper { display: flex; flex-direction: column; flex: 1; gap: 4px; }
+.edit-input.is-invalid { border-color: var(--danger); background: var(--danger-soft); }
+.edit-error { font-size: 0.75rem; color: var(--danger); }
